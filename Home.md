@@ -18,12 +18,10 @@ transfer the image to PC. The computation of phone is weaker than the PC. This p
 to receive the image and reassemble.    
 There are other projects that do the similar things. (For example: PC to android or Android to Android)
 So this project wouldn't implement these direction now.
-
-- [Get Start](https://github.com/SunnerLi/ImageSocket_Android/wiki/Get-Start)
-
+    
 The following page introduce the two mode transfer:
-- [TCP](https://github.com/SunnerLi/ImageSocket_Android/wiki/TCP)
-- [UDP](https://github.com/SunnerLi/ImageSocket_Android/wiki/UDP)
+- [TCP](https://github.com/SunnerLi/ImageSocket_Python/wiki/TCP)
+- [UDP](https://github.com/SunnerLi/ImageSocket_Python/wiki/UDP)
 
 
 The implementation rule is very important !!!
