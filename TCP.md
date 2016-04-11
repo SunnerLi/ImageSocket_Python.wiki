@@ -11,3 +11,15 @@ tcp socket object.
    sock = ImageSocket.ImageSocket()
    sock.socket(socket.AF_INET, socket.SOCK_STREAM)
 ```
+ </br>
+ </br>
+ </br>
+Other function to send image:
+```python
+   sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+   sock.bind (("", port))
+   sock.listen(1)
+   sock.settimeout(20)
+   opSock, address = sock.accept()
+   img = opSock.recv(2000000)
+```
