@@ -26,7 +26,7 @@ The following explain the usage of these function:
 * `sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)`       
 </br>   
 The usage of this function is similar to the usual socket. You can set the socket used again if the
-port is in zombie state. As its input argument, you should import the socket library too.      
+port is in zombie state. As its input argument, you should **import the socket** library too.      
 </br>   
 </br>   
 </br>   
@@ -34,7 +34,7 @@ port is in zombie state. As its input argument, you should import the socket lib
 * `sock.bind (("", port))`       
 </br>   
 The usage of this function is similar to the usual socket. You can bind the socket to the particular
-port number. The first argument is the local host. The example show empty that the system would 
+**port number**. The **first argument is the local host**. The example show empty that the system would 
 determine by itself.      
 </br>   
 </br>   
@@ -44,7 +44,7 @@ determine by itself.
 </br>   
 The usage of this function has a little different to the usual udp socket. The udp socket of this
 plugin just return one value. The detail of the image re-assembling had been implemented under the 
-project. So the output of the function would return the complete image directly. 
+project. So the output of the function would return the complete image directly.   
 The type of the return image is ndarray (Numpy object).
 </br>   
 </br>   
