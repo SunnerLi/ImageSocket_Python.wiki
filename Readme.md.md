@@ -33,3 +33,14 @@ UDP:
    sock.bind (("", port))
    img = sock.recvfrom(2000000)
 ```    
+
+Get Start
+---------------------
+The following is the environment of development. Don't garentee it would work normally if you didn't have the proper edition of other package.
+* OpenCV 2.4.0+
+* Numpy 1.10.4+
+* Python 2.7
+The command to install:
+```
+
+```
