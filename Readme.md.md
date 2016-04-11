@@ -42,5 +42,7 @@ The following is the environment of development. Don't garentee it would work no
 * Python 2.7
 The command to install:
 ```
-
+sudo pip install "https://github.com/sunnerli/ImageSocket_Python/tarball/0.0.1"
 ```
+The end number above is the version of this plugin.
+The edition number of this project would show at the top. (green small image)
