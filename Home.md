@@ -15,7 +15,7 @@ Motivation
 ---------------------
 It's wild to use RTP to transfer the video streaming. There's some situation that the phone would
 transfer the image to PC. The computation of phone is weaker than the PC. This project use this property
-to receive the image and reassemble.
+to receive the image and reassemble.    
 There are other projects that do the similar things. (For example: PC to android or Android to Android)
 So this project wouldn't implement these direction now.
 
