@@ -1,8 +1,17 @@
 # ImageSocket_Python
 [![Packagist](https://img.shields.io/packagist/l/doctrine/orm.svg?maxAge=2592000)]()
 [![Packagist](https://img.shields.io/badge/Develope-0.0.1-brightgreen.svg)]()</br>   
+    
 The python plugin to receive the image socket
-
+    
+       
+    
+<p align="center">
+  <img src="https://github.com/SunnerLi/ImageSocket/blob/master/Image/logo.jpeg"/>
+</p> 
+    
+       
+    
 Abstract
 ---------------------
 This project provide a new class ImageSocket. As the usual, you can easily receive the string. But It's not easy to receive the image with a few code. On the linux platform, GNU provide TCP & UDP two WiFi method to pass information. This project build a basic API that the developer can receive the image in a easy way!    
