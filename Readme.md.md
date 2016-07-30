@@ -59,6 +59,7 @@ The following is the environment of development. Don't garentee it would work no
 * Numpy 1.10.4+
 * Python 2.7  
 * pybluez if you want to use bluetooth transfer    
+    
 The command to install:
 ```
 sudo pip install "https://github.com/sunnerli/ImageSocket_Python/tarball/1.0.0"
